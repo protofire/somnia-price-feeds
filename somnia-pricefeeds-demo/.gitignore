@@ -1,0 +1,22 @@
+# Node / Hardhat
+node_modules/
+artifacts/
+cache/
+coverage/
+typechain-types/
+
+# Env & secrets
+.env
+*.env
+*.pem
+*.key
+
+# Broadcast / deployments (optional – keeps addresses local)
+broadcast/
+ignition/deployments/
+
+# Editor
+.DS_Store
+.vscode/
+.idea/
+

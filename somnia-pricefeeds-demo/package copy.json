@@ -1,0 +1,23 @@
+{
+  "name": "somnia-pricefeeds-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "hardhat compile",
+    "deploy:ethusd": "hardhat ignition deploy ./ignition/modules/PriceConsumer.ts --network somnia --parameters feedAddress=0xd9132c1d762D432672493F640a63B758891B449e",
+    "deploy:btcusd": "hardhat ignition deploy ./ignition/modules/PriceConsumer.ts --network somnia --parameters feedAddress=0x8CeE6c58b8CbD8afdEaF14e6fCA0876765e161fE",
+    "deploy:usdcusd": "hardhat ignition deploy ./ignition/modules/PriceConsumer.ts --network somnia --parameters feedAddress=0xa2515C9480e62B510065917136B08F3f7ad743B4"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "^0.8.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^0.15.9",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "ethers": "^6.12.1",
+    "hardhat": "^2.22.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
