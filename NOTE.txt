@@ -1,0 +1,2 @@
+This package.json has no `"type": "module"`, so Hardhat treats the project as CommonJS.
+Use the provided hardhat.config.ts. If you also have a local hardhat.config.js, delete or rename it.
